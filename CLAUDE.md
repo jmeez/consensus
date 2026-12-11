@@ -136,6 +136,12 @@ Near-term candidates, roughly in order of value:
 
 ## Session log
 
+- **2026-12-10**: No change to Nova. A **copy** of the front end (`src/App.jsx`, `src/lib`,
+  `src/data` at `d787136`) was taken into the StreetSpread repo (`StreetSpread/streetspread`,
+  `workspace/`, branch `claude/focused-dijkstra-7d3b3w`) and reworked there as the signed-in
+  launchpad home on StreetSpread's real skills, workflows and `/v1` data, behind a flag that is
+  off. Nova stays the equities product on mock data; the two now diverge on purpose. Notion
+  hub not updated for this.
 - **2026-09-24 (2)**: Roadmap #2 + data-layer half of #6. Split the data layer
   into src/data/universe.js; built server/si.mjs (FINRA + EDGAR → /api/si,
   cached, unit-tested) and applyLiveSI overlay with vintage/"(est.)" labels.
